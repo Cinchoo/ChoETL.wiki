@@ -4,3 +4,18 @@
 * [Getting started](Tutorial)
 * [Examples](Examples)
 * [External articles and tutorials](Web-resources)
+
+## CSV
+* [Possible Targets](Targets)
+* [Possible Layouts](Layouts)
+* [Possible Layout Renderers](Layout-Renderers)
+
+## FixedLength
+* [Possible Targets](Targets)
+* [Possible Layouts](Layouts)
+* [Possible Layout Renderers](Layout-Renderers)
+
+## Xml
+* [Possible Targets](Targets)
+* [Possible Layouts](Layouts)
+* [Possible Layout Renderers](Layout-Renderers)
