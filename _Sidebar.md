@@ -7,14 +7,12 @@
 
 ## CSV
 * [Quick CSV Load](QuickCSVLoad)
-* [Quick CSV Generate](QuickCSVGenerate)
+* [Quick CSV Write](QuickCSVWrite)
 
 ## FixedLength
-* [Possible Targets](Targets)
-* [Possible Layouts](Layouts)
-* [Possible Layout Renderers](Layout-Renderers)
+* [Quick FixedLength Load](QuickFixedLengthLoad)
+* [Quick FixedLength Write](QuickFixedLengthWrite)
 
 ## Xml
-* [Possible Targets](Targets)
-* [Possible Layouts](Layouts)
-* [Possible Layout Renderers](Layout-Renderers)
+* [Quick Xml Load](QuickXmlLoad)
+* [Quick xml Write](QuickXmlWrite)
