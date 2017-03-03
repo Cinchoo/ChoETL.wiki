@@ -6,9 +6,8 @@
 * [External articles and tutorials](Web-resources)
 
 ## CSV
-* [Possible Targets](Targets)
-* [Possible Layouts](Layouts)
-* [Possible Layout Renderers](Layout-Renderers)
+* [Quick CSV Load](QuickCSVLoad)
+* [Quick CSV Generate](QuickCSVGenerate)
 
 ## FixedLength
 * [Possible Targets](Targets)
