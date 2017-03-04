@@ -3,9 +3,9 @@
 To load FixedLength file, use ChoFixedLengthReader component to parse it. Sample below shows how to load FixedLength file (Emp.txt)
 
 ``` txt
-00001Tom       
-00002Carl      
-00003Mark      
+Id      Name      
+1       Carl      
+2       Mark      
 ```
 
 Load using iterator
