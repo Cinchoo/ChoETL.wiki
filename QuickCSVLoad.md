@@ -14,3 +14,12 @@ Load using iterator
 foreach (var e in new ChoCSVReader("Emp.csv"))
     Console.WriteLine(e.ToStringEx());
 ```
+Load using loop
+
+``` csharp
+var reader = new ChoCSVReader("Emp.csv");
+object rec = null;
+ 
+while ((rec = reader.Read()) != null)
+    Console.WriteLine(rec.ToStringEx());
+```
