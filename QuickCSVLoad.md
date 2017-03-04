@@ -1,0 +1,16 @@
+#Loading CSV file
+
+To load CSV file, use CSVReader component to parse it. Sample below shows how to load CSV file (Emp.csv)
+
+``` txt
+1,Tom
+2,Carl
+3,Mark
+```
+
+Load using iterator
+
+``` csharp
+foreach (var e in new ChoCSVReader("Emp.csv"))
+    Console.WriteLine(e.ToStringEx());
+```
