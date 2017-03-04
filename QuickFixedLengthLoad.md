@@ -1,6 +1,6 @@
 #Loading FixedLength file
 
-To load FixedLength file, use FixedLengthReader component to parse it. Sample below shows how to load FixedLength file (Emp.txt)
+To load FixedLength file, use ChoFixedLengthReader component to parse it. Sample below shows how to load FixedLength file (Emp.txt)
 
 ``` txt
 00001Tom       
