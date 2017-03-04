@@ -50,8 +50,7 @@ To generate any file (CSV, FixedLength, Xml), simple use the appropriate writer 
 
 ``` txt
 1,Tom
-2,Carl
-3,Mark
+2,Jason
 ```
 
 Write list of objects
