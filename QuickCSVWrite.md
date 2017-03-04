@@ -1,5 +1,5 @@
 #Writing CSV file
-To generate CSV file, use the CSVWriter component to generate it. Sample below shows how to create CSV file (Emp.csv)
+To generate CSV file, use the ChoCSVWriter component to generate it. Sample below shows how to create CSV file (Emp.csv)
 
 ``` txt
 1,Mark
