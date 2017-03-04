@@ -49,7 +49,7 @@ while ((rec = reader.Read()) != null)
 To generate any file (CSV, FixedLength, Xml), simple use the appropriate writer component to generate it. Sample below shows how to create CSV file (Emp.csv)
 
 ``` txt
-1,Tom
+1,Mark
 2,Jason
 ```
 
