@@ -1,6 +1,6 @@
 #Loading CSV file
 
-To load CSV file, use CSVReader component to parse it. Sample below shows how to load CSV file (Emp.csv)
+To load CSV file, use ChoCSVReader component to parse it. Sample below shows how to load CSV file (Emp.csv)
 
 ``` txt
 1,Tom
