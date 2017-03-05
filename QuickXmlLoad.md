@@ -2,7 +2,7 @@
 
 To load Xml file, use ChoXmlReader component to parse it. Sample below shows how to load Xml file (Emp.xml)
 
-``` txt
+``` xml
 <Employees>
     <Employee Id='1'>
         <Name>Tom</Name>
