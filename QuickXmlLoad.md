@@ -1,0 +1,30 @@
+#Loading Xml file
+
+To load Xml file, use ChoXmlReader component to parse it. Sample below shows how to load Xml file (Emp.xml)
+
+``` txt
+<Employees>
+    <Employee Id='1'>
+        <Name>Tom</Name>
+    </Employee>
+    <Employee Id='2'>
+        <Name>Mark</Name>
+    </Employee>
+</Employees>
+```
+
+Load using iterator
+
+``` csharp
+foreach (var e in new ChoXmlReader("Emp.xml"))
+    Console.WriteLine(e.ToStringEx());
+```
+Load using loop
+
+``` csharp
+var reader = new ChoXmlReader("Emp.xml");
+object rec = null;
+ 
+while ((rec = reader.Read()) != null)
+    Console.WriteLine(rec.ToStringEx());
+```
