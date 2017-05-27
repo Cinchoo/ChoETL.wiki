@@ -35,7 +35,7 @@ foreach (var e in new ChoCSVReader("Emp.csv"))
     Console.WriteLine(e.ToStringEx());
 ```
 
-Load using loop
+### Load using loop
 
 ``` csharp
 var reader = new ChoCSVReader("Emp.csv");
@@ -45,7 +45,7 @@ while ((rec = reader.Read()) != null)
     Console.WriteLine(rec.ToStringEx());
 ```
 
-##Writing file
+## Writing file
 To generate any file (CSV, FixedLength, Xml), simple use the appropriate writer component to generate it. Sample below shows how to create CSV file (Emp.csv)
 
 ``` txt
@@ -53,7 +53,7 @@ To generate any file (CSV, FixedLength, Xml), simple use the appropriate writer 
 2,Jason
 ```
 
-Write list of objects
+### Write list of objects
 
 ``` csharp
 List<ExpandoObject> objs = new List<ExpandoObject>();
@@ -73,7 +73,7 @@ using (var parser = new ChoCSVWriter("Emp.csv"))
 }
 ```
 
-Write each object
+### Write each object
 
 ``` csharp
 using (var parser = new ChoCSVWriter("Emp.csv"))
