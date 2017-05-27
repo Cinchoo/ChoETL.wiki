@@ -8,13 +8,13 @@ Id      Name
 2       Mark      
 ```
 
-## Load using iterator
+### Load using iterator
 
 ``` csharp
 foreach (var e in new FixedLengthReader("Emp.txt"))
     Console.WriteLine(e.ToStringEx());
 ```
-## Load using loop
+### Load using loop
 
 ``` csharp
 var reader = new ChoCSVReader("Emp.txt");
