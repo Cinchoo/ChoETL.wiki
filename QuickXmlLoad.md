@@ -13,13 +13,13 @@ To load Xml file, use ChoXmlReader component to parse it. Sample below shows how
 </Employees>
 ```
 
-## Load using iterator
+### Load using iterator
 
 ``` csharp
 foreach (var e in new ChoXmlReader("Emp.xml"))
     Console.WriteLine(e.ToStringEx());
 ```
-## Load using loop
+### Load using loop
 
 ``` csharp
 var reader = new ChoXmlReader("Emp.xml");
