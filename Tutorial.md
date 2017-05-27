@@ -18,7 +18,7 @@ using ChoETL;
 
 That's it, you are ready to use Cinchoo ETL for extracting and generating various formatted files.
 
-##Loading file
+## Loading file
 
 To load any file (CSV, FixedLength, Xml), simple use the appropriate reader component to parse it. Sample below shows how to load CSV file (Emp.csv)
 
@@ -28,7 +28,7 @@ To load any file (CSV, FixedLength, Xml), simple use the appropriate reader comp
 3,Mark
 ```
 
-Load using iterator
+### Load using iterator
 
 ``` csharp
 foreach (var e in new ChoCSVReader("Emp.csv"))
