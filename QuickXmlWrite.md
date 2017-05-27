@@ -15,7 +15,7 @@ To generate Xml file, use the ChoXmlWriter component to generate it. Sample belo
 </Employees>
 ```
 
-## Write list of objects
+### Write list of objects
 
 ``` csharp
 List<ExpandoObject> objs = new List<ExpandoObject>();
@@ -35,7 +35,7 @@ using (var parser = new ChoXmlWriter("Emp.xml").WithXPath("Employees/Employee"))
 }
 ```
 
-## Write each object
+### Write each object
 
 ``` csharp
 using (var parser = new ChoXmlWriter("Emp.xml").WithXPath("Employees/Employee"))
