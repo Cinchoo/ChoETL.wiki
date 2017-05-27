@@ -7,7 +7,7 @@ Id      Name
 2       Jason     
 ```
 
-## Write list of objects
+### Write list of objects
 
 ``` csharp
 List<ExpandoObject> objs = new List<ExpandoObject>();
@@ -29,7 +29,7 @@ using (var parser = new ChoFixedLengthWriter("Emp.txt").WithFirstLineHeader().
 }
 ```
 
-## Write each object
+### Write each object
 
 ``` csharp
 using (var parser = new ChoFixedLengthWriter("Emp.txt").WithFirstLineHeader().
