@@ -6,7 +6,7 @@ To generate CSV file, use the ChoCSVWriter component to generate it. Sample belo
 2,Jason
 ```
 
-## Write list of objects
+### Write list of objects
 
 ``` csharp
 List<ExpandoObject> objs = new List<ExpandoObject>();
@@ -26,7 +26,7 @@ using (var parser = new ChoCSVWriter("Emp.csv"))
 }
 ```
 
-## Write each object
+### Write each object
 
 ``` csharp
 using (var parser = new ChoCSVWriter("Emp.csv"))
