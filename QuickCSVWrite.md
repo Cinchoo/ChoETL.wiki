@@ -46,25 +46,8 @@ using (var parser = new ChoCSVWriter("Emp.csv"))
 ``` csharp
 public class Employee
 {
-    [ChoCSVRecordField(1)]
-    [Required]
-    public int Id
-    {
-        get;
-        set;
-    }
-    [ChoCSVRecordField(2)]
-    [DefaultValue("XXXX")]
-    public string Name
-    {
-        get;
-        set;
-    }
-
-    public override string ToString()
-    {
-        return "{0}. {1}.".FormatString(Id, Name);
-    }
+    public int Id { get; set; }
+    public string Name { get; set; }
 }
 ``` 
 ``` csharp
