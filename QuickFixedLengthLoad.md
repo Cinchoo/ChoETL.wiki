@@ -11,15 +11,35 @@ Id      Name
 ### Load using iterator
 
 ``` csharp
-foreach (var e in new FixedLengthReader("Emp.txt"))
+foreach (var e in new ChoFixedLengthReader("Emp.txt"))
     Console.WriteLine(e.ToStringEx());
 ```
 ### Load using loop
 
 ``` csharp
-var reader = new ChoCSVReader("Emp.txt");
+var reader = new ChoFixedLengthReader("Emp.txt");
 object rec = null;
  
 while ((rec = reader.Read()) != null)
     Console.WriteLine(rec.ToStringEx());
+```
+### Load with field specs
+
+``` csharp
+foreach (var e in new ChoFixedLengthReader("Emp.txt").WithField("Id", 0, 8).WithField(8, 10))
+    Console.WriteLine(e.ToStringEx());
+```
+### Load using POCO object
+``` csharp
+public partial class Employee
+{
+	[ChoFixedLengthRecordField(0, 8)]
+	public int Id { get; set; }
+	[ChoFixedLengthRecordField(8, 10)]
+	public string Name { get; set; }
+}
+``` 
+``` csharp
+foreach (var e in new FixedLengthReader<Employee>("Emp.txt"))
+    Console.WriteLine(e.ToStringEx());
 ```
