@@ -42,3 +42,38 @@ using (var parser = new ChoCSVWriter("Emp.csv"))
     parser.Write(item);
 }
 ```
+### Write using POCO object
+``` csharp
+public class Employee
+{
+    [ChoCSVRecordField(1)]
+    [Required]
+    public int Id
+    {
+        get;
+        set;
+    }
+    [ChoCSVRecordField(2)]
+    [DefaultValue("XXXX")]
+    public string Name
+    {
+        get;
+        set;
+    }
+
+    public override string ToString()
+    {
+        return "{0}. {1}.".FormatString(Id, Name);
+    }
+}
+``` 
+``` csharp
+List<Employee> objs = new List<Employee>();
+objs.Add(new Employee() { Id = 1, Name = "Tom" });
+objs.Add(new Employee() { Id = 2, Name = "Mark" });
+
+using (var parser = new ChoCSVWriter<Employee>("Emp.csv"))
+{
+    parser.Write(objs);
+}
+```
