@@ -27,24 +27,15 @@ while ((rec = reader.Read()) != null)
 ``` csharp
 public class Employee
 {
-    [ChoCSVRecordField(1)]
-    [Required]
     public int Id
     {
         get;
         set;
     }
-    [ChoCSVRecordField(2)]
-    [DefaultValue("XXXX")]
     public string Name
     {
         get;
         set;
-    }
-
-    public override string ToString()
-    {
-        return "{0}. {1}.".FormatString(Id, Name);
     }
 }
 ``` 
