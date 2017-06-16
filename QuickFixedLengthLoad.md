@@ -46,3 +46,4 @@ foreach (var e in new FixedLengthReader<Employee>("Emp.txt"))
 
 Please visit below article for detailed walk-through of Flat (FixedLength) file reader
 
+[Cinchoo ETL - FixedLength Reader](https://www.codeproject.com/Articles/1166802/Cinchoo-ETL-FixedLengthReader)
