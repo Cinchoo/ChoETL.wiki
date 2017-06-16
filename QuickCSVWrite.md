@@ -62,6 +62,6 @@ using (var parser = new ChoCSVWriter<Employee>("Emp.csv"))
 ```
 
 
-Please visit below article for detailed walk-through of CSV reader
+Please visit below article for detailed walk-through of CSV writer
 
 [Cinchoo ETL - CSV Writer](http://www.codeproject.com/Articles/1155891/Cinchoo-ETL-CSVWriter)
