@@ -47,3 +47,7 @@ using (var parser = new ChoFixedLengthWriter("Emp.txt").WithFirstLineHeader().
     parser.Write(item);
 }
 ```
+
+Please visit below article for detailed walk-through of Flat (FixedLength) file writer
+
+[Cinchoo ETL - FixedLength Writer](https://www.codeproject.com/Articles/1167944/Cinchoo-ETL-FixedLengthWriter)
