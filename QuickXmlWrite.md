@@ -51,3 +51,7 @@ using (var parser = new ChoXmlWriter("Emp.xml").WithXPath("Employees/Employee"))
     parser.Write(item);
 }
 ```
+
+Please visit below article for detailed walk-through of Xml file writer
+
+[Cinchoo ETL - Xml Writer](https://www.codeproject.com/Articles/1173777/Cinchoo-ETL-Xml-Writer)
