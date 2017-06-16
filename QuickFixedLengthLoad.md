@@ -43,3 +43,6 @@ public partial class Employee
 foreach (var e in new FixedLengthReader<Employee>("Emp.txt"))
     Console.WriteLine(e.ToStringEx());
 ```
+
+Please visit below article for detailed walk-through of Flat (FixedLength) file reader
+
