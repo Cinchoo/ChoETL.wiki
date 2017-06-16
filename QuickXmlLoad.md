@@ -28,3 +28,7 @@ object rec = null;
 while ((rec = reader.Read()) != null)
     Console.WriteLine(rec.ToStringEx());
 ```
+
+Please visit below article for detailed walk-through of Xml file writer
+
+[Cinchoo ETL - Xml Reader](https://www.codeproject.com/Articles/1171289/Cinchoo-ETL-XmlReader)
