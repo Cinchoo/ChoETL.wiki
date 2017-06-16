@@ -35,3 +35,7 @@ public class Employee
 foreach (var e in new ChoCSVReader<Employee>("Emp.csv"))
     Console.WriteLine(e.ToStringEx());
 ```
+
+Please visit below article for detailed walk-through of CSV reader
+
+[Cinchoo ETL - CSV Reader](http://www.codeproject.com/Articles/1145337/ChoETL-CSVReader)
