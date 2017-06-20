@@ -12,7 +12,7 @@ Id,Name
 ### Load using iterator
 
 ``` csharp
-foreach (var e in new ChoCSVReader("Emp.csv").WithFirstLineHeader())
+foreach (dynamic e in new ChoCSVReader("Emp.csv").WithFirstLineHeader())
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
