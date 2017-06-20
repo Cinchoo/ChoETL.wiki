@@ -11,7 +11,7 @@ Id      Name
 ### Load using iterator
 
 ``` csharp
-foreach (var e in new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader())
+foreach (dynamic e in new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader())
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
