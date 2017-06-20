@@ -16,7 +16,7 @@ To load Xml file, use ChoXmlReader component to parse it. Sample below shows how
 ### Load using iterator
 
 ``` csharp
-foreach (var e in new ChoXmlReader("Emp.xml"))
+foreach (dynamic e in new ChoXmlReader("Emp.xml"))
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
