@@ -41,7 +41,7 @@ public partial class Employee
 ``` 
 ``` csharp
 foreach (var e in new FixedLengthReader<Employee>("Emp.txt"))
-    Console.WriteLine(e.ToStringEx());
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 
 Please visit below article for detailed walk-through of Flat (FixedLength) file reader
