@@ -19,3 +19,7 @@
 ## JSON
 * [Quick JSON Load](QuickJSONLoad)
 * [Quick JSON Write](QuickJSONWrite)
+
+## KVP
+* [Quick KVP Load](QuickKVPLoad)
+* [Quick KVP Write](QuickKVPWrite)
