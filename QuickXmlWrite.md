@@ -51,6 +51,24 @@ using (var parser = new ChoXmlWriter("Emp.xml").WithXPath("Employees/Employee"))
     parser.Write(item);
 }
 ```
+### Write using POCO object
+``` csharp
+public class Employee
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+}
+``` 
+``` csharp
+List<Employee> objs = new List<Employee>();
+objs.Add(new Employee() { Id = 1, Name = "Tom" });
+objs.Add(new Employee() { Id = 2, Name = "Mark" });
+
+using (var parser = new ChoXmlWriter<Employee>("Emp.xml").WithXPath("Employees/Employee"))
+{
+    parser.Write(objs);
+}
+```
 
 Please visit below article for detailed walk-through of Xml file writer
 
