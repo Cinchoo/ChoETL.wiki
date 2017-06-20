@@ -1,28 +1,31 @@
 ## Loading Xml file
 
-To load Xml file, use ChoXmlReader component to parse it. Sample below shows how to load Xml file (Emp.xml)
+To load JSON file, use ChoJSONReader component to parse it. Sample below shows how to load JSON file (Emp.json)
 
 ``` xml
-<Employees>
-    <Employee Id='1'>
-        <Name>Tom</Name>
-    </Employee>
-    <Employee Id='2'>
-        <Name>Mark</Name>
-    </Employee>
-</Employees>
+[
+    {
+    "Id": 1,
+    "Name": "Mark"
+    },
+    {
+    "Id": 2,
+    "Name": "Tom"
+    }
+]
+
 ```
 
 ### Load using iterator
 
 ``` csharp
-foreach (dynamic e in new ChoXmlReader("Emp.xml"))
+foreach (dynamic e in new ChoJSONReader("Emp.json"))
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
 
 ``` csharp
-var reader = new ChoXmlReader("Emp.xml");
+var reader = new ChoJSONReader("Emp.json");
 object rec = null;
  
 while ((rec = reader.Read()) != null)
@@ -37,10 +40,7 @@ public class Employee
 }
 ``` 
 ``` csharp
-foreach (var e in new ChoXmlReader<Employee>("Emp.xml"))
+foreach (var e in new ChoJSONReader<Employee>("Emp.json"))
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 
-Please visit below article for detailed walk-through of Xml file reader
-
-[Cinchoo ETL - Xml Reader](https://www.codeproject.com/Articles/1171289/Cinchoo-ETL-XmlReader)
