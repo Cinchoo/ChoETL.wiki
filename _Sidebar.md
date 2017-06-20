@@ -14,4 +14,4 @@
 
 ## Xml
 * [Quick Xml Load](QuickXmlLoad)
-* [Quick xml Write](QuickXmlWrite)
+* [Quick Xml Write](QuickXmlWrite)
