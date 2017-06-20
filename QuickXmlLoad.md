@@ -28,6 +28,18 @@ object rec = null;
 while ((rec = reader.Read()) != null)
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
+### Load using POCO object
+``` csharp
+public class Employee
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+}
+``` 
+``` csharp
+foreach (var e in new ChoXmlReader<Employee>("Emp.xml"))
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
+```
 
 Please visit below article for detailed walk-through of Xml file reader
 
