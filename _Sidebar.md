@@ -16,6 +16,6 @@
 * [Quick Xml Load](QuickXmlLoad)
 * [Quick Xml Write](QuickXmlWrite)
 
-## Xml
+## JSON
 * [Quick JSON Load](QuickJSONLoad)
 * [Quick JSON Write](QuickJSONWrite)
