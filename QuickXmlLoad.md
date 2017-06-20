@@ -17,7 +17,7 @@ To load Xml file, use ChoXmlReader component to parse it. Sample below shows how
 
 ``` csharp
 foreach (var e in new ChoXmlReader("Emp.xml"))
-    Console.WriteLine(e.ToStringEx());
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
 
@@ -26,7 +26,7 @@ var reader = new ChoXmlReader("Emp.xml");
 object rec = null;
  
 while ((rec = reader.Read()) != null)
-    Console.WriteLine(rec.ToStringEx());
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 
 Please visit below article for detailed walk-through of Xml file reader
