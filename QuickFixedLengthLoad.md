@@ -11,23 +11,23 @@ Id      Name
 ### Load using iterator
 
 ``` csharp
-foreach (var e in new ChoFixedLengthReader("Emp.txt"))
-    Console.WriteLine(e.ToStringEx());
+foreach (var e in new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader())
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
 
 ``` csharp
-var reader = new ChoFixedLengthReader("Emp.txt");
+var reader = new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader();
 object rec = null;
  
 while ((rec = reader.Read()) != null)
-    Console.WriteLine(rec.ToStringEx());
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load with field specs
 
 ``` csharp
-foreach (var e in new ChoFixedLengthReader("Emp.txt").WithField("Id", 0, 8).WithField(8, 10))
-    Console.WriteLine(e.ToStringEx());
+foreach (var e in new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader().WithField("Id", 0, 8).WithField(8, 10))
+    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using POCO object
 ``` csharp
