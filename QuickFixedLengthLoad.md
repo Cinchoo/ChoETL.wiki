@@ -18,7 +18,7 @@ foreach (dynamic e in new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader())
 
 ``` csharp
 var reader = new ChoFixedLengthReader("Emp.txt").WithFirstLineHeader();
-object rec = null;
+dynamic rec;
  
 while ((rec = reader.Read()) != null)
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
