@@ -1,6 +1,6 @@
-## Loading Xml file
+## Loading Key-Value (KVP) pair file
 
-To load JSON file, use ChoJSONReader component to parse it. Sample below shows how to load JSON file (Emp.json)
+To load KVP file, use ChoKVPReader component to parse it. Sample below shows how to load ics file (sample.ics)
 
 ``` xml
 BEGIN:VCALENDAR
@@ -36,17 +36,34 @@ END:VCALENDAR
 ### Load using iterator
 
 ``` csharp
-foreach (dynamic e in new ChoJSONReader("Emp.json"))
-    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
+using (var r = new ChoKVPReader(@"sample.ics"))
+{
+	r.Configuration.RecordStart = "BEGIN:VEVENT";
+	r.Configuration.RecordEnd = "END:VEVENT";
+	r.Configuration.IgnoreEmptyLine = true;
+	r.Configuration.Comment = ";";
+	foreach (dynamic item in r)
+	{
+		Console.WriteLine(item.SUMMARY);
+	}
+}
 ```
 ### Load using loop
 
 ``` csharp
-var reader = new ChoJSONReader("Emp.json");
-object rec = null;
- 
-while ((rec = reader.Read()) != null)
-    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
+using (var r = new ChoKVPReader(@"sample.ics"))
+{
+	r.Configuration.RecordStart = "BEGIN:VEVENT";
+	r.Configuration.RecordEnd = "END:VEVENT";
+	r.Configuration.IgnoreEmptyLine = true;
+	r.Configuration.Comment = ";";
+
+	dynamic rec;
+	while ((rec = r.Read()) != null)
+	{
+		Console.WriteLine(rec.SUMMARY);
+	}
+}
 ```
 ### Load using POCO object
 ``` csharp
