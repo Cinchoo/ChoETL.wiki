@@ -19,7 +19,7 @@ foreach (dynamic e in new ChoCSVReader("Emp.csv").WithFirstLineHeader())
 
 ``` csharp
 var reader = new ChoCSVReader("Emp.csv").WithFirstLineHeader();
-object rec = null;
+dynamic rec;
  
 while ((rec = reader.Read()) != null)
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
