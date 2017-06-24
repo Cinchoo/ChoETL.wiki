@@ -23,7 +23,7 @@ foreach (dynamic e in new ChoXmlReader("Emp.xml"))
 
 ``` csharp
 var reader = new ChoXmlReader("Emp.xml");
-object rec = null;
+dynamic rec;
  
 while ((rec = reader.Read()) != null)
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
