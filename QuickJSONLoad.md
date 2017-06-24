@@ -1,4 +1,4 @@
-## Loading Xml file
+## Loading JSON file
 
 To load JSON file, use ChoJSONReader component to parse it. Sample below shows how to load JSON file (Emp.json)
 
