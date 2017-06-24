@@ -26,7 +26,7 @@ foreach (dynamic e in new ChoJSONReader("Emp.json"))
 
 ``` csharp
 var reader = new ChoJSONReader("Emp.json");
-object rec = null;
+dynamic rec;
  
 while ((rec = reader.Read()) != null)
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
