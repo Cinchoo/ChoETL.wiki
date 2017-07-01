@@ -44,3 +44,6 @@ foreach (var e in new ChoJSONReader<Employee>("Emp.json"))
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 
+For more information, please visit below article
+
+[Convert JSON to CSV file](https://www.codeproject.com/Articles/1193650/Cinchoo-ETL-Quick-Start-Converting-JSON-to-CSV-Fil)
