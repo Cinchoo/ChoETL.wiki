@@ -4,7 +4,7 @@ To create multi record file, use ChoManifoldWriter component to write it. Sample
 
 First define POCO classes with specifications. Customer class is defined to create the records in CSV format, Order class is defined to create the records in fixed length format.
 
-``` cs
+``` csharp
     [ChoCSVRecordObject(";")]
     public class Customer
     {
@@ -15,11 +15,6 @@ First define POCO classes with specifications. Customer class is defined to crea
         public string Address { get; set; }
         public string City { get; set; }
         public string Country { get; set; }
-
-        public override string ToString()
-        {
-            return "Customer: " + CustomerID + " - " + CompanyName + ", " + ContactName;
-        }
     }
 
     [ChoFixedLengthRecordObject]
@@ -27,58 +22,50 @@ First define POCO classes with specifications. Customer class is defined to crea
     {
         [ChoFixedLengthRecordField(0, 8)]
         [ChoDefaultValue("() => DateTime.Now")]
-        public string Field1 { get; set; }
+        public string OrderDate { get; set; }
 
         [ChoFixedLengthRecordField(8, 3)]
-        public string Field2 { get; set; }
+        public int Id { get; set; }
 
         [ChoFixedLengthRecordField(11, 3)]
-        public int Field3 { get; set; }
-
-        public override string ToString()
-        {
-            return "SampleType: " + Field2 + " - " + Field3;
-        }
+        public string Code { get; set; }
     }
 ``` 
 
-
-### Load using iterator
+### Write list of objects
 
 ``` csharp
-using (var r = new ChoKVPManifoldReader(@"sample.txt")
-                .WithCustomRecordSelector((l) =>
-                {
-                    if (l.Length == 90)
-                        return typeof(FixedLengthEmp);
-                    else
-                        return typeof(CSVEmp);
-                })
-)
+List<object> objs = new List<object>();
+Customr s = new Customer() { CustomerID = "Raj", CompanyName = "ABC Inc" };
+objs.Add(s);
+
+var o = new Order { Id = 100, Code = "ABC" };
+objs.Add(o);
+
+using (var stream = new MemoryStream())
+using (var reader = new StreamReader(stream))
+using (var writer = new StreamWriter(stream))
+using (var parser = new ChoManifoldWriter(writer))
 {
-	foreach (var item in r)
-	{
-		Console.WriteLine(item.ToString());
-	}
+    parser.Write(objs);
+
+    writer.Flush();
+    stream.Position = 0;
+
+    Console.WriteLine(reader.ReadToEnd());
 }
+
 ```
-### Load using loop
+
+### Write each object
 
 ``` csharp
-using (var r = new ChoManifoldReader(@"sample.txt")
-                .WithCustomRecordSelector((l) =>
-                {
-                    if (l.Length == 90)
-                        return typeof(FixedLengthEmp);
-                    else
-                        return typeof(CSVEmp);
-                })
-)
+using (var parser = new ChoCSVWriter("Emp.csv"))
 {
-	object rec;
-	while ((rec = r.Read()) != null)
-	{
-		Console.WriteLine(rec.ToString());
-	}
+    Customr s = new Customer() { CustomerID = "Raj", CompanyName = "ABC Inc" };
+    parser.Write(s);
+
+    var o = new Order { Id = 100, Code = "ABC" };
+    parser.Write(o);
 }
 ```
