@@ -23,3 +23,7 @@
 ## KVP
 * [Quick KVP Load](QuickKVPLoad)
 * [Quick KVP Write](QuickKVPWrite)
+
+## Manifold
+* [Quick Manifold Load](QuickManifoldLoad)
+* [Quick Manifold Write](QuickManifoldWrite)
