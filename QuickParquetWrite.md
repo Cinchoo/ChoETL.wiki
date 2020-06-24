@@ -1,10 +1,7 @@
 ## Writing Parquet file
 To generate Parquet file, use the ChoParquetWriter component to generate it. Sample below shows how to create Parquet file (Emp.parquet)
 
-``` txt
-1,Mark
-2,Jason
-```
+![](https://github.com/Cinchoo/ChoETL/blob/master/ParquetSample1.PNG)
 
 ### Write list of objects
 
