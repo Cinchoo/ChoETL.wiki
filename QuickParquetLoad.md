@@ -2,12 +2,7 @@
 
 To load Parquet file, use ChoParquetReader component to parse it. Sample below shows how to load Parquet file (Emp.parquet)
 
-``` txt
-Id,Name
-1,Tom
-2,Carl
-3,Mark
-```
+![](https://github.com/Cinchoo/ChoETL/blob/master/ParquetSample1.PNG)
 
 ### Load using iterator
 
