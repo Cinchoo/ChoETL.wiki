@@ -4,10 +4,10 @@ To generate Yaml file, use the ChoYamlWriter component to generate it. Sample be
 ``` txt
 emps:
     - id:   1
-        name:   Tom
+      name:   Tom
 
     - id:   2
-        name:   Mark
+      name:   Mark
 ```
 
 ### Write list of objects
