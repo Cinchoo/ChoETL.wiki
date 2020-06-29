@@ -3,11 +3,11 @@
 To load Yaml file, use ChoYamlReader component to parse it. Sample below shows how to load Yaml file (Emp.yaml)
 ```
 emps:
-    - id:   1
-        name:   Tom
+    - id: 1
+      name: Tom
 
-    - id:   2
-        name:   Mark
+    - id: 2
+      name: Mark
 ```
 ### Load using iterator
 
