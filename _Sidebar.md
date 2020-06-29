@@ -27,3 +27,7 @@
 ## Parquet
 * [Quick Parquet Load](QuickParquetLoad)
 * [Quick Parquet Write](QuickParquetWrite)
+
+## Yaml
+* [Quick Yaml Load](QuickYamlLoad)
+* [Quick Yaml Write](QuickYamlWrite)
