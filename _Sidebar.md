@@ -24,10 +24,6 @@
 * [Quick KVP Load](QuickKVPLoad)
 * [Quick KVP Write](QuickKVPWrite)
 
-## Manifold
-* [Quick Manifold Load](QuickManifoldLoad)
-* [Quick Manifold Write](QuickManifoldWrite)
-
 ## Parquet
 * [Quick Parquet Load](QuickParquetLoad)
 * [Quick Parquet Write](QuickParquetWrite)
