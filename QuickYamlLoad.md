@@ -39,4 +39,4 @@ foreach (var e in new ChoYamlReader<Employee>("Emp.yaml").WithYamlPath("$.emps[*
 
 Please visit below article for detailed walk-through of Yaml reader
 
-[Cinchoo ETL - Yaml Reader](https://www.codeproject.com/Articles/5270332/Cinchoo-ETL-Yaml-Reader)
+[Cinchoo ETL - Yaml Reader](https://www.codeproject.com/Articles/5272376/Cinchoo-ETL-Yaml-Reader)
