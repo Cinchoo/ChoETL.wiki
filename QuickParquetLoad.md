@@ -7,7 +7,7 @@ To load Parquet file, use ChoParquetReader component to parse it. Sample below s
 ### Load using iterator
 
 ``` csharp
-foreach (dynamic e in new ChoYamlReader("Emp.parquet"))
+foreach (dynamic e in new ChoParquetReader("Emp.parquet"))
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using loop
