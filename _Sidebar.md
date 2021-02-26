@@ -31,3 +31,7 @@
 ## Yaml
 * [Quick Yaml Load](QuickYamlLoad)
 * [Quick Yaml Write](QuickYamlWrite)
+
+## Avro
+* [Quick Avro Load](QuickAvroLoad)
+* [Quick Avro Write](QuickAvroWrite)
