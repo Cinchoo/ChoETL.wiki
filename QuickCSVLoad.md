@@ -1,6 +1,6 @@
 ## Loading CSV file
 
-To load CSV file, use ChoCSVReader component to parse it. Sample below shows how to load CSV file (Emp.csv)
+To load CSV file, use ChoCSVLiteReader component to parse it. Sample below shows how to load CSV file (Emp.csv)
 
 ``` txt
 Id,Name
@@ -12,17 +12,30 @@ Id,Name
 ### Load using iterator
 
 ``` csharp
-foreach (dynamic e in new ChoCSVReader("Emp.csv").WithFirstLineHeader())
-    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
+using (var r = new ChoCSVLiteReader())
+{
+    //Open the reader, skip the header
+    foreach (var cols in r.ReadFile("emp.csv").Skip(1))
+    {
+        Console.WriteLine($"Id: {cols[0]}");
+        Console.WriteLine($"Name: {cols[1]}");
+    }
+}
 ```
 ### Load using loop
 
 ``` csharp
-var reader = new ChoCSVReader("Emp.csv").WithFirstLineHeader();
-dynamic rec;
- 
-while ((rec = reader.Read()) != null)
-    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
+using (var r = new ChoCSVLiteReader())
+{
+    var recNum =  r.ReadFile("emp.csv").Skip(1).GetEnumerator();
+    //Open the reader, skip the header
+    while (recNum.MoveNext())
+    {
+        var cols = recNum.Current;
+        Console.WriteLine($"Id: {cols[0]}");
+        Console.WriteLine($"Name: {cols[1]}");
+    }
+}
 ```
 ### Load using POCO object
 ``` csharp
@@ -33,10 +46,18 @@ public class Employee
 }
 ``` 
 ``` csharp
-foreach (var e in new ChoCSVReader<Employee>("Emp.csv").WithFirstLineHeader())
-    Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
+foreach (var rec in r.ReadFile<EmployeeRec>("emp.csv", true, 
+     mapper: (lineno, cols, rec) =>
+     {
+         rec.Id = cols[0].CastTo<int>();
+         rec.Name = cols[1];
+     }))
+{
+    Console.WriteLine($"Id: {rec.Id}");
+    Console.WriteLine($"Name: {rec.Name}");
+}
 ```
 
 Please visit below article for detailed walk-through of CSV reader
 
-[Cinchoo ETL - CSV Reader](http://www.codeproject.com/Articles/1145337/ChoETL-CSVReader)
+[Cinchoo ETL - CSV Lite Reader](https://www.codeproject.com/Articles/5320967/Cinchoo-ETL-CSV-Lite-Reader)
