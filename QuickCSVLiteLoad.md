@@ -27,8 +27,8 @@ using (var r = new ChoCSVLiteReader())
 ``` csharp
 using (var r = new ChoCSVLiteReader())
 {
-    var recNum =  r.ReadFile("emp.csv").Skip(1).GetEnumerator();
     //Open the reader, skip the header
+    var recNum =  r.ReadFile("emp.csv").Skip(1).GetEnumerator();
     while (recNum.MoveNext())
     {
         var cols = recNum.Current;
