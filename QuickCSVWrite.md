@@ -34,12 +34,12 @@ using (var parser = new ChoCSVWriter("Emp.csv"))
     dynamic rec1 = new ExpandoObject();
     rec1.Id = 1;
     rec1.Name = "Mark";
-    parser.Write(item);
+    parser.Write(rec1);
 
-    dynamic rec1 = new ExpandoObject();
-    rec1.Id = 2;
-    rec1.Name = "Jason";
-    parser.Write(item);
+    dynamic rec2 = new ExpandoObject();
+    rec2.Id = 2;
+    rec2.Name = "Jason";
+    parser.Write(rec2);
 }
 ```
 ### Write using POCO object
