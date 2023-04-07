@@ -19,9 +19,9 @@ foreach (dynamic e in new ChoCSVReader("Emp.csv").WithFirstLineHeader())
 
 ``` csharp
 var reader = new ChoCSVReader("Emp.csv").WithFirstLineHeader();
-dynamic rec;
+dynamic e;
  
-while ((rec = reader.Read()) != null)
+while ((e = reader.Read()) != null)
     Console.WriteLine("Id: " + e.Id + " Name: " + e.Name);
 ```
 ### Load using POCO object
